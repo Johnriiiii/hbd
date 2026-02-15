@@ -39,38 +39,33 @@ document.addEventListener("DOMContentLoaded", function () {
     "December",
   ];
 
-  const targetDay = 7;
-  const targetMonthIndex = 11; // December
-  const targetYear = 2024;
-  const birthYear = 2001;
+  const targetDay = 16;
+  const targetMonthIndex = 1; // February (0-based)
+  const birthYear = 1980;
+  const targetAge = 46;
+  const animationTickMs = 170;
 
   let currentDay = 1;
   let currentMonthIndex = 0;
-  let currentYear = birthYear;
   let currentAge = 0;
 
   const interval = setInterval(() => {
-    // Update day, month, year, and age in the DOM
     dayElement.textContent = currentDay;
     monthElement.textContent = months[currentMonthIndex];
-    yearElement.textContent = currentYear;
+    yearElement.textContent = birthYear;
     ageElement.textContent = currentAge;
 
-    // Smoothly increment day, month, year, and age
     if (currentDay < targetDay) {
       currentDay++;
     } else if (currentMonthIndex < targetMonthIndex) {
-      currentDay = targetDay; // Fix day
+      currentDay = targetDay;
       currentMonthIndex++;
-    } else if (currentYear < targetYear) {
-      currentMonthIndex = targetMonthIndex; // Fix month
-      currentYear++;
+    } else if (currentAge < targetAge) {
       currentAge++;
     } else {
-      // Stop animation when target is reached
       clearInterval(interval);
     }
-  }, 250); // Smoother speed adjustment
+  }, animationTickMs);
 });
 
 // animation timeline

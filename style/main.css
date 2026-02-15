@@ -106,6 +106,15 @@ body {
   margin-right: 10px;
 }
 
+.profile-picture {
+  height: 520px;
+  max-width: 90%;
+  width: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
 .profile-name {
   font-size: 1.5rem;
   font-weight: bold;
@@ -339,6 +348,10 @@ body {
   .six .hat {
     /* top: -20px; */
     width: 50px;
+  }
+
+  .profile-picture {
+    height: 320px;
   }
 
   .wish-hbd {
