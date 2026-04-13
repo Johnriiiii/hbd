@@ -39,15 +39,15 @@ document.addEventListener("DOMContentLoaded", function () {
     "December",
   ];
 
-  const targetDay = 16;
-  const targetMonthIndex = 1; // February (0-based)
-  const birthYear = 1980;
-  const targetAge = 46;
+  const targetDay = 14;
+  const targetMonthIndex = 3; // April (0-based)
+  const birthYear = 2004;
+  const targetAge = 22;
   const animationTickMs = 170;
 
   let currentDay = 1;
   let currentMonthIndex = 0;
-  let currentAge = 0;
+  let currentAge = 1;
 
   const interval = setInterval(() => {
     dayElement.textContent = currentDay;
